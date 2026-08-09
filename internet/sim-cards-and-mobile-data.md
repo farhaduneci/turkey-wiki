@@ -38,14 +38,14 @@ Turkey registers phones by **IMEI**, separately from the SIM. A foreign phone's 
 - Registration is limited to **one device per person/passport every three years** (another rule worth reconfirming before you rely on it, since these limits do change).
 - If you overshoot the 120 days without registering, the phone gets blocked from making/receiving calls on any Turkish carrier — other features (data, WiFi, emergency calls) reportedly keep working.
 
-**How to register:** log into [e-Devlet](../apps/e-devlet.md) and use the **IMEI Kaydet** section (there's an official video walkthrough linked from the e-Devlet site). If your residence permit hasn't come through yet by the 120-day mark, you can alternatively register the phone in person at a carrier branch (Turkcell, Türk Telekom, Vodafone) — they charge their own service fee for this.
+**How to register:** log into [e-Devlet](../apps/e-devlet.md) and use the **IMEI Kaydet** section — I haven't documented the exact steps within that section yet. If your residence permit hasn't come through yet by the 120-day mark, you can alternatively register the phone in person at a carrier branch (Turkcell, Türk Telekom, Vodafone) — they charge their own service fee for this.
 
 ## Home Broadband / WiFi
 
 Once you've rented a place, home broadband options run around **1,200 TL/month** for an unlimited connection, plus roughly **1,000 TL** in setup/registration fees on top (both figures are rough — get a current quote from the provider).
 
 - **Türk Telekom locks you into an 18-month contract** — factor that in before signing up, especially if your stay is uncertain (contract terms vary by provider and may change — confirm before signing).
-- Of the providers I compared, **TurkNet** had the best overall deal and wasn't locked in the same way — worth checking first.
+- Of the providers I compared, **TurkNet** had the best overall deal and wasn't locked in the same way — worth checking first. I haven't documented their sign-up process here; check their website directly for current plans and availability at your address.
 
 ## Mobile LTE Hotspots / Modems
 
