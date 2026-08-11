@@ -51,6 +51,7 @@ Once your address is registered, you can pull an **Address Registration Certific
 - [e-Devlet (e-Government)](../apps/e-devlet.md) — pulling the Address Registration Certificate once you're done here.
 - [Closed Neighborhoods (Kapalı Mahalle)](closed-neighborhoods.md) — check before you commit to an address.
 - [Opening a Bank Account](../banking/bank-account.md) — hits the same utility-bill-not-in-your-name issue.
+- [Sahibinden](../apps/sahibinden.md) — the utility-bill issue often starts here, at lease-signing.
 
 ## Sources
 
