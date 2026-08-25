@@ -1,3 +1,5 @@
+
+
 # 🇹🇷 Turkey Wiki
 
 A collection of everything I've learned while living in Turkey.
@@ -44,7 +46,7 @@ This repository is my attempt to collect everything in one place—based on my e
 
 ## Contributing
 
-Found something outdated, incorrect, or missing? Feel free to open an issue or submit a pull request. Contributions are welcome.
+Found something outdated, incorrect, or missing? Feel free to open an issue or commit and push directly to main. Contributions are welcome.
 
 If this repository helped you, consider giving it a ⭐.
 
@@ -57,5 +59,3 @@ This is personal experience, not legal/financial/immigration advice. See [DISCLA
 Feel free to share, adapt, and build upon the content in this repository, as long as appropriate credit is given.
 
 Licensed under **CC BY 4.0**. See [LICENSE](LICENSE.md) for the full license text.
-
-
